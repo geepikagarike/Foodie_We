@@ -1,0 +1,20 @@
+{
+  "name": "foodie_we-main",
+  "version": "1.0.0",
+  "description": "FoodieWe is a Food restaurant Website which is made using Reactjs and little Bootstrap 5. It consist of proper navigation and home , about , services and contact section with Some Amazing CSS Animations and properties.",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [],
+  "author": "geepika",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-scripts": "^5.0.1"
+  }
+}
